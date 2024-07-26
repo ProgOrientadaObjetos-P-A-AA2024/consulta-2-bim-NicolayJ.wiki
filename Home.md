@@ -18,9 +18,38 @@ Sí, en Python, es posible tener una clase que herede de varias clases simultán
 
 ![image](https://github.com/user-attachments/assets/18a02bc9-4216-4ca7-9700-5fdfe4f06db9)
 
+En este ejemplo, la clase Hija hereda atributos y métodos tanto de la clase Padre1 como de la clase Padre2.
+
+**Ventajas de la Herencia**
+
+1. Reutilización de Código:
+
+_La herencia permite reutilizar el código existente. Si ya tienes una clase con funcionalidades deseadas, puedes crear una nueva clase que herede de ella y aprovechar sus métodos y atributos sin necesidad de reescribir el código._
+
+2. Extensibilidad:
+
+_Es fácil extender la funcionalidad de clases existentes. Puedes añadir nuevos métodos y atributos a una clase hija, o sobrescribir los métodos heredados para ajustarlos a nuevas necesidades._
+
+3. Mantenimiento Simplificado:
+
+_Al tener una estructura de clases bien organizada y reutilizable, el mantenimiento del código se vuelve más sencillo. Las modificaciones y mejoras en las clases padre se reflejan automáticamente en las clases hijas._
+
+4. Estructura y Organización:
+
+_La herencia permite organizar el código de manera jerárquica y lógica. Esto facilita la comprensión del código y su estructura, especialmente en proyectos grandes._
+
+
+***
+
 ## POLIMORFISMO
+
+
 ***
 ### BIBLIOGRAFIA
 https://ellibrodepython.com/herencia-en-python
 
 https://atareao.es/pyldora/la-herencia-en-python/
+
+https://synzen.org/6-3-herencia-y-polimorfismo-como-usar-herencia-y-polimorfismo-en-python/
+
+https://lathack.com/herencia-y-polimorfismo-en-python/

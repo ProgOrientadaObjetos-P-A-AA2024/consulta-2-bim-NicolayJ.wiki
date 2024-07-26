@@ -43,6 +43,51 @@ _La herencia permite organizar el código de manera jerárquica y lógica. Esto 
 
 ## POLIMORFISMO
 
+El polimorfismo es uno de los pilares básicos en la [programación orientada a objetos](https://ellibrodepython.com/programacion-orientada-a-objetos-python), por lo que para entenderlo es importante tener las bases de la POO y la [herencia](https://ellibrodepython.com/herencia-en-python) bien asentadas.
+
+El término polimorfismo tiene origen en las palabras poly (muchos) y morfo (formas), y aplicado a la programación hace referencia a que los objetos pueden tomar diferentes formas. ¿Pero qué significa esto?
+
+Pues bien, significa que objetos de diferentes clases pueden ser accedidos utilizando el mismo interfaz, mostrando un comportamiento distinto (tomando diferentes formas) según cómo sean accedidos.
+
+En lenguajes de programación como Python, que tiene tipado dinámico, el polimorfismo va muy relacionado con el [duck typing](https://ellibrodepython.com/duck-typing-python).
+
+Sin embargo, para entender bien este concepto, es conveniente explicarlo desde el punto de vista de un lenguaje de programación con tipado estático como Java.
+
+### Polimorfismo en Java
+
+Vamos a comenzar definiendo una clase `Animal`.
+
+![image](https://github.com/user-attachments/assets/2c5a9c1d-8fcb-4481-a7c2-34a980b0b028)
+
+
+Y dos clases `Perro` y `Gato` que heredan de la anterior.
+
+![image](https://github.com/user-attachments/assets/4cb40376-2ba4-4107-b82a-c62418bb2e41)
+
+El polimorfismo es precisamente lo que nos permite hacer lo siguiente:
+
+![image](https://github.com/user-attachments/assets/de6dc64c-7f28-4b2c-bf02-5ba12536370d)
+
+El siguiente código es también correcto. Tenemos un array de `Animal` donde cada elemento toma la forma de `Perro` o de `Gato`.
+
+![image](https://github.com/user-attachments/assets/63ba90fe-121c-48ea-b1d0-f9573a0726c2)
+
+**AHORA EN PYTHON!!**
+
+Podemos recrear el ejemplo de Java de la siguiente manera. Supongamos que tenemos un clase `Animal` con un método `hablar()`.
+
+![image](https://github.com/user-attachments/assets/3f6e3f78-8b28-4b18-be5d-e86440499211)
+
+Por otro lado tenemos otras dos clases, `Perro`, `Gato` que heredan de la anterior. Además, implementan el método `hablar()` de una forma distinta.
+
+![image](https://github.com/user-attachments/assets/9aa76b44-f479-447e-93f1-ec657bebe54d)
+
+A continuación creamos un objeto de cada clase y llamamos al método `hablar()`. Podemos observar que cada animal se comporta de manera distinta al usar `hablar()`.
+
+![image](https://github.com/user-attachments/assets/bcd98582-06c0-4778-a2ce-90c4abc2b944)
+
+En el caso anterior, la variable `animal` ha ido “tomando las formas” de `Perro` y `Gato`. Sin embargo, nótese que al tener tipado dinámico este ejemplo hubiera funcionado igual sin que existiera herencia entre `Perro` y `Gato`
+
 
 ***
 ### BIBLIOGRAFIA
@@ -50,6 +95,4 @@ https://ellibrodepython.com/herencia-en-python
 
 https://atareao.es/pyldora/la-herencia-en-python/
 
-https://synzen.org/6-3-herencia-y-polimorfismo-como-usar-herencia-y-polimorfismo-en-python/
-
-https://lathack.com/herencia-y-polimorfismo-en-python/
+https://ellibrodepython.com/polimorfismo-en-programacion
